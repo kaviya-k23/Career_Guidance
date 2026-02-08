@@ -1,0 +1,11 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+.env
+*.env
+*.pkl
+*.joblib
+__pycache__/
+*.pyc
+venv/
+.env.*
